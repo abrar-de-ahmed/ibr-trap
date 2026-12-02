@@ -369,21 +369,21 @@
   },
   "social": {
     "reddit": {
-      "posts": 213,
+      "posts": 214,
       "avg_engagement": 0,
       "best_subreddit": null,
       "status": "active",
       "posted_count": 1
     },
     "twitter": {
-      "posts": 110,
+      "posts": 111,
       "avg_engagement": 0,
       "best_time": null,
       "status": "active",
       "posted_count": 1
     },
     "pinterest": {
-      "pins": 166,
+      "pins": 167,
       "avg_clicks": 0,
       "best_type": null,
       "status": "active",
@@ -396,42 +396,6 @@
     },
     "total_posts": 6,
     "recent_posts": {
-      "2026-09-01": [
-        {
-          "platform": "reddit",
-          "date": "2026-09-01",
-          "title": "",
-          "status": "failed",
-          "is_experiment": false,
-          "post_url": null
-        },
-        {
-          "platform": "pinterest",
-          "date": "2026-09-01",
-          "title": "",
-          "status": "failed",
-          "is_experiment": false,
-          "post_url": null
-        }
-      ],
-      "2026-09-02": [
-        {
-          "platform": "reddit",
-          "date": "2026-09-02",
-          "title": "",
-          "status": "failed",
-          "is_experiment": false,
-          "post_url": null
-        },
-        {
-          "platform": "pinterest",
-          "date": "2026-09-02",
-          "title": "",
-          "status": "failed",
-          "is_experiment": false,
-          "post_url": null
-        }
-      ],
       "2026-09-03": [
         {
           "platform": "reddit",
@@ -2721,45 +2685,35 @@
           "is_experiment": false,
           "post_url": null
         }
+      ],
+      "2026-12-02": [
+        {
+          "platform": "reddit",
+          "date": "2026-12-02",
+          "title": "",
+          "status": "failed",
+          "is_experiment": false,
+          "post_url": null
+        },
+        {
+          "platform": "twitter",
+          "date": "2026-12-02",
+          "title": "",
+          "status": "failed",
+          "is_experiment": false,
+          "post_url": null
+        },
+        {
+          "platform": "pinterest",
+          "date": "2026-12-02",
+          "title": "",
+          "status": "failed",
+          "is_experiment": false,
+          "post_url": null
+        }
       ]
     },
     "engagement": {
-      "2026-09-01": {
-        "reddit": {
-          "likes": 0,
-          "follows": 0,
-          "comments": 0
-        },
-        "twitter": {
-          "likes": 5,
-          "follows": 0,
-          "retweets": 1,
-          "comments": 0
-        },
-        "pinterest": {
-          "likes": 0,
-          "follows": 0,
-          "saves": 0
-        }
-      },
-      "2026-09-02": {
-        "reddit": {
-          "likes": 0,
-          "follows": 0,
-          "comments": 0
-        },
-        "twitter": {
-          "likes": 7,
-          "follows": 0,
-          "retweets": 1,
-          "comments": 0
-        },
-        "pinterest": {
-          "likes": 0,
-          "follows": 0,
-          "saves": 0
-        }
-      },
       "2026-09-03": {
         "reddit": {
           "likes": 0,
@@ -4361,6 +4315,24 @@
           "follows": 0,
           "saves": 0
         }
+      },
+      "2026-12-02": {
+        "reddit": {
+          "likes": 0,
+          "follows": 0,
+          "comments": 0
+        },
+        "twitter": {
+          "likes": 0,
+          "follows": 0,
+          "retweets": 0,
+          "comments": 0
+        },
+        "pinterest": {
+          "likes": 0,
+          "follows": 0,
+          "saves": 0
+        }
       }
     },
     "weekly_follows": [
@@ -4441,17 +4413,17 @@
       "reddit": {
         "created": true,
         "username": "AbrardeAhmed",
-        "last_active": "2026-11-30"
+        "last_active": "2026-12-02"
       },
       "twitter": {
         "created": true,
         "username": "bg_remover",
-        "last_active": "2026-11-30"
+        "last_active": "2026-12-02"
       },
       "pinterest": {
         "created": true,
         "username": "BGRemoverPro",
-        "last_active": "2026-11-30"
+        "last_active": "2026-12-02"
       },
       "medium": {
         "created": false,
