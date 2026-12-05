@@ -4,13 +4,9 @@
   "lastKnownHashes": {
     "homepage": "b1c4435edfbdec01f40e23ae995a6e8fcc60e31a666aaf513eef0b05484e2f0b",
     "homepageStable": "b1c4435edfbdec01f40e23ae995a6e8fcc60e31a666aaf513eef0b05484e2f0b",
-    "homepageFull": "be8398771484dcbb334eb1b48e7a5991c419976af2c5dd55db2c7e10108a7590"
+    "homepageFull": "4c61f9c38935adb2057a459b8fac330a0d3dc4142315b85610506b0d28d659ff"
   },
   "responseTimeHistory": [
-    {
-      "time": "2026-10-09T04:12:45.802Z",
-      "ms": 303
-    },
     {
       "time": "2026-10-09T12:27:38.890Z",
       "ms": 186
@@ -678,10 +674,14 @@
     {
       "time": "2026-12-05T15:04:54.180Z",
       "ms": 151
+    },
+    {
+      "time": "2026-12-05T23:45:03.042Z",
+      "ms": 151
     }
   ],
   "alerts": [],
-  "checkCount": 754,
+  "checkCount": 755,
   "firstCheck": "2026-05-11",
   "bravoOverride": null,
   "lastCheck": "2026-12-05",
