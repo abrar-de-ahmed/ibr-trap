@@ -4448,7 +4448,7 @@
     }
   },
   "backlinks": {
-    "total_created": 83,
+    "total_created": 85,
     "total_indexed": 0,
     "platforms": {
       "medium": {
@@ -4464,13 +4464,13 @@
         "status": "active"
       },
       "tumblr": {
-        "created": 29,
+        "created": 30,
         "indexed": 0,
         "rank_impact": 0,
         "status": "active"
       },
       "devto": {
-        "created": 30,
+        "created": 31,
         "indexed": 0,
         "rank_impact": 0,
         "status": "active"
