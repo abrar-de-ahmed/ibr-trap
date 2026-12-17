@@ -369,21 +369,21 @@
   },
   "social": {
     "reddit": {
-      "posts": 228,
+      "posts": 229,
       "avg_engagement": 0,
       "best_subreddit": null,
       "status": "active",
       "posted_count": 1
     },
     "twitter": {
-      "posts": 125,
+      "posts": 126,
       "avg_engagement": 0,
       "best_time": null,
       "status": "active",
       "posted_count": 1
     },
     "pinterest": {
-      "pins": 181,
+      "pins": 182,
       "avg_clicks": 0,
       "best_type": null,
       "status": "active",
@@ -396,32 +396,6 @@
     },
     "total_posts": 6,
     "recent_posts": {
-      "2026-09-17": [
-        {
-          "platform": "reddit",
-          "date": "2026-09-17",
-          "title": "",
-          "status": "failed",
-          "is_experiment": false,
-          "post_url": null
-        },
-        {
-          "platform": "twitter",
-          "date": "2026-09-17",
-          "title": "",
-          "status": "failed",
-          "is_experiment": false,
-          "post_url": null
-        },
-        {
-          "platform": "pinterest",
-          "date": "2026-09-17",
-          "title": "",
-          "status": "failed",
-          "is_experiment": false,
-          "post_url": null
-        }
-      ],
       "2026-09-18": [
         {
           "platform": "reddit",
@@ -2725,27 +2699,35 @@
           "is_experiment": false,
           "post_url": null
         }
+      ],
+      "2026-12-17": [
+        {
+          "platform": "reddit",
+          "date": "2026-12-17",
+          "title": "",
+          "status": "failed",
+          "is_experiment": false,
+          "post_url": null
+        },
+        {
+          "platform": "twitter",
+          "date": "2026-12-17",
+          "title": "Need transparent backgrounds for logos, profile pics, or design work? Free browser tool, no signup needed -> https://bgremoverdigital.craftedmindss.com #DesignTools #FreeTool\n#FreeTool #SmallBusiness #Ecommerce",
+          "status": "failed",
+          "is_experiment": false,
+          "post_url": null
+        },
+        {
+          "platform": "pinterest",
+          "date": "2026-12-17",
+          "title": "",
+          "status": "failed",
+          "is_experiment": false,
+          "post_url": null
+        }
       ]
     },
     "engagement": {
-      "2026-09-17": {
-        "reddit": {
-          "likes": 0,
-          "follows": 0,
-          "comments": 0
-        },
-        "twitter": {
-          "likes": 0,
-          "follows": 0,
-          "retweets": 0,
-          "comments": 0
-        },
-        "pinterest": {
-          "likes": 0,
-          "follows": 0,
-          "saves": 0
-        }
-      },
       "2026-09-18": {
         "reddit": {
           "likes": 0,
@@ -4329,6 +4311,24 @@
           "follows": 0,
           "saves": 0
         }
+      },
+      "2026-12-17": {
+        "reddit": {
+          "likes": 0,
+          "follows": 0,
+          "comments": 0
+        },
+        "twitter": {
+          "likes": 0,
+          "follows": 0,
+          "retweets": 0,
+          "comments": 0
+        },
+        "pinterest": {
+          "likes": 0,
+          "follows": 0,
+          "saves": 0
+        }
       }
     },
     "weekly_follows": [
@@ -4409,17 +4409,17 @@
       "reddit": {
         "created": true,
         "username": "AbrardeAhmed",
-        "last_active": "2026-12-16"
+        "last_active": "2026-12-17"
       },
       "twitter": {
         "created": true,
         "username": "bg_remover",
-        "last_active": "2026-12-16"
+        "last_active": "2026-12-17"
       },
       "pinterest": {
         "created": true,
         "username": "BGRemoverPro",
-        "last_active": "2026-12-16"
+        "last_active": "2026-12-17"
       },
       "medium": {
         "created": false,
