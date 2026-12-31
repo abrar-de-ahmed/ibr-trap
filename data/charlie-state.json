@@ -4,13 +4,9 @@
   "lastKnownHashes": {
     "homepage": "b1c4435edfbdec01f40e23ae995a6e8fcc60e31a666aaf513eef0b05484e2f0b",
     "homepageStable": "b1c4435edfbdec01f40e23ae995a6e8fcc60e31a666aaf513eef0b05484e2f0b",
-    "homepageFull": "ff9fded9fbddaf60ba9ed8c662ef62ccda7d4cc77454a6fd6e125172d44b993e"
+    "homepageFull": "61ea2c04df12e81e6b696bbc757fdbfc1a337dbbb4841507871acc8a750aa586"
   },
   "responseTimeHistory": [
-    {
-      "time": "2026-10-26T02:50:38.011Z",
-      "ms": 272
-    },
     {
       "time": "2026-10-26T12:07:15.402Z",
       "ms": 260
@@ -678,13 +674,17 @@
     {
       "time": "2026-12-30T23:12:34.221Z",
       "ms": 156
+    },
+    {
+      "time": "2026-12-31T04:46:47.403Z",
+      "ms": 242
     }
   ],
   "alerts": [],
-  "checkCount": 817,
+  "checkCount": 818,
   "firstCheck": "2026-05-11",
   "bravoOverride": null,
-  "lastCheck": "2026-12-30",
+  "lastCheck": "2026-12-31",
   "v2MigrationDate": "2026-05-10",
   "v2MigrationNote": "Reset from v1 — all previous alerts were false positives (Content Tampering: Next.js build hash changes, Injected Code: GA4 not whitelisted, Site Unreachable: ghost.findings crash bug). See commit for details.",
   "v3MigrationDate": "2026-05-11",
