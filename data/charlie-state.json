@@ -2,15 +2,11 @@
   "status": "active",
   "mode": "monitor",
   "lastKnownHashes": {
-    "homepage": "b1c4435edfbdec01f40e23ae995a6e8fcc60e31a666aaf513eef0b05484e2f0b",
-    "homepageStable": "b1c4435edfbdec01f40e23ae995a6e8fcc60e31a666aaf513eef0b05484e2f0b",
-    "homepageFull": "fed417c6fea32c4ca64e60ef06f974656525956711b928f82a67d8c015eb2992"
+    "homepage": "fc2781445aa92d3701b69cefacf061e0f00d20b3d7aa5fdd9fcfaae6bf6aad5d",
+    "homepageStable": "fc2781445aa92d3701b69cefacf061e0f00d20b3d7aa5fdd9fcfaae6bf6aad5d",
+    "homepageFull": "7ccae77644f8f10777a8323fb76196ed7351ed810f24a920eee429fd5e20d3cf"
   },
   "responseTimeHistory": [
-    {
-      "time": "2026-10-27T11:28:17.693Z",
-      "ms": 291
-    },
     {
       "time": "2026-10-27T17:17:52.500Z",
       "ms": 282
@@ -678,10 +674,22 @@
     {
       "time": "2027-01-01T05:01:47.937Z",
       "ms": 279
+    },
+    {
+      "time": "2027-01-01T14:24:00.304Z",
+      "ms": 224
     }
   ],
-  "alerts": [],
-  "checkCount": 821,
+  "alerts": [
+    {
+      "date": "2027-01-01",
+      "time": "2027-01-01T14:24:00.304Z",
+      "findings": [
+        "Content Tampering"
+      ]
+    }
+  ],
+  "checkCount": 822,
   "firstCheck": "2026-05-11",
   "bravoOverride": null,
   "lastCheck": "2027-01-01",
